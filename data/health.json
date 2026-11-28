@@ -5,7 +5,7 @@
    "board": "1Password",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.5,
    "total": 79
   },
   "2K": {
@@ -21,7 +21,7 @@
    "board": "6sense",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 36
   },
   "AWL (All Web Leads)": {
@@ -37,7 +37,7 @@
    "board": "Abode%20Money",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 11
   },
   "Aceable": {
@@ -45,7 +45,7 @@
    "board": "aceable",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 0
   },
   "Adthena": {
@@ -61,7 +61,7 @@
    "board": "airtable",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 7
   },
   "Airwallex": {
@@ -77,7 +77,7 @@
    "board": "alertmedia",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 18
   },
   "Allen Control Systems": {
@@ -85,7 +85,7 @@
    "board": "allen-control-systems",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 19
   },
   "Ambiq": {
@@ -93,7 +93,7 @@
    "board": "ambiqmicroinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 40
   },
   "Amplitude": {
@@ -115,7 +115,7 @@
    "board": "apptronik",
    "matched": 1,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 87
   },
   "Arista Networks": {
@@ -123,7 +123,7 @@
    "board": "aristanetworks",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 0.9,
    "total": 219
   },
   "Arrive Logistics": {
@@ -131,7 +131,7 @@
    "board": "arrivelogistics",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.9,
    "total": 57
   },
   "Asure Software": {
@@ -139,7 +139,7 @@
    "board": "asuresoftware",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 1
   },
   "Auctane": {
@@ -155,7 +155,7 @@
    "board": "austinsensing",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.2,
    "total": 15
   },
   "Avride": {
@@ -179,7 +179,7 @@
    "board": "base-power",
    "matched": 6,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 199
   },
   "Bazaarvoice": {
@@ -187,7 +187,7 @@
    "board": "bazaarvoice",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 1.2,
    "total": 14
   },
   "BetterUp": {
@@ -203,7 +203,7 @@
    "board": "bigcommerce.wd12.myworkdayjobs.com/Commerce",
    "matched": 0,
    "ok": true,
-   "seconds": 3.1,
+   "seconds": 3.3,
    "total": 14
   },
   "Boom": {
@@ -219,7 +219,7 @@
    "board": "boxinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 127
   },
   "Braze": {
@@ -227,7 +227,7 @@
    "board": "braze",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "total": 357
   },
   "Brevo": {
@@ -243,7 +243,7 @@
    "board": "brex",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.2,
    "total": 266
   },
   "Bumble": {
@@ -259,7 +259,7 @@
    "board": "buspatrol",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "total": 20
   },
   "Canva": {
@@ -267,7 +267,7 @@
    "board": "Canva",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "total": 33
   },
   "CaptivateIQ": {
@@ -275,14 +275,16 @@
    "board": "captivateiq",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.8,
    "total": 21
   },
   "Cart.com": {
    "ats": "workday",
    "board": "wd1.myworkdaysite.com/recruiting/cart/Cart",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 2.5,
+   "total": 23
   },
   "Century Communities": {
    "ats": "greenhouse",
@@ -297,7 +299,7 @@
    "board": "CesiumAstro",
    "matched": 1,
    "ok": true,
-   "seconds": 1.0,
+   "seconds": 1.4,
    "total": 379
   },
   "Charles Schwab": {
@@ -311,7 +313,7 @@
    "board": "charterup",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 21
   },
   "Chime": {
@@ -319,7 +321,7 @@
    "board": "chime",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 76
   },
   "Civitech": {
@@ -327,7 +329,7 @@
    "board": "civitech",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "total": 10
   },
   "Clear": {
@@ -343,7 +345,7 @@
    "board": "cloudflare",
    "matched": 1,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "total": 532
   },
   "Cohere": {
@@ -359,7 +361,7 @@
    "board": "commvault",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.1,
    "total": 58
   },
   "Confluent": {
@@ -375,21 +377,23 @@
    "board": "contoro",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.0,
    "total": 14
   },
   "CrowdStrike": {
    "ats": "workday",
    "board": "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 7.7,
+   "total": 137
   },
   "Culture Amp": {
    "ats": "greenhouse",
    "board": "cultureamp",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "total": 27
   },
   "DISCO": {
@@ -397,7 +401,7 @@
    "board": "disco",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "total": 35
   },
   "DRW": {
@@ -405,7 +409,7 @@
    "board": "drweng",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "total": 148
   },
   "Datadog": {
@@ -413,7 +417,7 @@
    "board": "datadog",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.7,
    "total": 392
   },
   "Decagon": {
@@ -421,7 +425,7 @@
    "board": "decagon",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "total": 101
   },
   "Dell Technologies": {
@@ -443,7 +447,7 @@
    "board": "dialpad",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 15
   },
   "DoorDash": {
@@ -451,7 +455,7 @@
    "board": "doordashusa",
    "matched": 2,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.7,
    "total": 401
   },
   "Doxel": {
@@ -459,7 +463,7 @@
    "board": "doxel",
    "matched": 0,
    "ok": true,
-   "seconds": 1.2,
+   "seconds": 6.0,
    "total": 15
   },
   "Drover": {
@@ -467,7 +471,7 @@
    "board": "workshop-hiring",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 6
   },
   "Dun & Bradstreet": {
@@ -475,7 +479,7 @@
    "board": "dnb",
    "matched": 0,
    "ok": true,
-   "seconds": 1.0,
+   "seconds": 2.0,
    "total": 93
   },
   "Enverus": {
@@ -489,7 +493,7 @@
    "board": "epicgames",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 138
   },
   "Esper": {
@@ -497,7 +501,7 @@
    "board": "esper",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.7,
    "total": 8
   },
   "Expedia Group": {
@@ -505,7 +509,7 @@
    "board": "expedia.wd108.myworkdayjobs.com/search",
    "matched": 0,
    "ok": true,
-   "seconds": 4.9,
+   "seconds": 4.7,
    "total": 114
   },
   "Fab2": {
@@ -521,7 +525,7 @@
    "board": "fictiv",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 97
   },
   "Files.com": {
@@ -529,14 +533,16 @@
    "board": "filescom",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 3
   },
   "Flex": {
    "ats": "workday",
    "board": "flextronics.wd1.myworkdayjobs.com/careers",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 12.7,
+   "total": 142
   },
   "Fluidstack": {
    "ats": "ashby",
@@ -551,21 +557,23 @@
    "board": "flynncompanies",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.9,
    "total": 142
   },
   "Forcepoint": {
    "ats": "workday",
    "board": "forcepoint.wd1.myworkdayjobs.com/external-careers",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 3.0,
+   "total": 6
   },
   "Foth": {
    "ats": "lever",
    "board": "foth",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.8,
    "total": 61
   },
   "G2": {
@@ -581,21 +589,23 @@
    "board": "golfscopeinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "total": 0
   },
   "GlobalFoundries": {
    "ats": "workday",
    "board": "globalfoundries.wd1.myworkdayjobs.com/External",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 7.8,
+   "total": 182
   },
   "Gong": {
    "ats": "greenhouse",
    "board": "gongio",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 82
   },
   "Gopuff": {
@@ -603,7 +613,7 @@
    "board": "gopuff",
    "matched": 0,
    "ok": true,
-   "seconds": 10.0,
+   "seconds": 1.3,
    "total": 748
   },
   "Graphcore": {
@@ -611,7 +621,7 @@
    "board": "graphcore",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 183
   },
   "H Company": {
@@ -619,7 +629,7 @@
    "board": "hcompany",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 27
   },
   "Hadrian Automation": {
@@ -627,7 +637,7 @@
    "board": "hadrian-automation",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 187
   },
   "Handoff": {
@@ -635,7 +645,7 @@
    "board": "handoff",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "total": 10
   },
   "Homeward": {
@@ -643,7 +653,7 @@
    "board": "homeward",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 3
   },
   "Hudson River Trading": {
@@ -651,7 +661,7 @@
    "board": "wehrtyou",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 86
   },
   "Hyliion": {
@@ -675,7 +685,7 @@
    "board": "iconcareers",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 62
   },
   "Infinitum": {
@@ -683,7 +693,7 @@
    "board": "infinitumelectric",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 17
   },
   "Inorsa": {
@@ -695,15 +705,17 @@
   "Intel": {
    "ats": "workday",
    "board": "intel.wd1.myworkdayjobs.com/External",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 9.5,
+   "total": 170
   },
   "Interface": {
    "ats": "ashby",
    "board": "interface",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 3
   },
   "Intersect": {
@@ -711,21 +723,23 @@
    "board": "intersect",
    "matched": 0,
    "ok": true,
-   "seconds": 15.9,
+   "seconds": 0.8,
    "total": 30
   },
   "Jabil": {
    "ats": "workday",
    "board": "jabil.wd5.myworkdayjobs.com/Jabil_Careers",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 9.4,
+   "total": 196
   },
   "Kakegroup": {
    "ats": "lever",
    "board": "kakegroup",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 1.8,
    "total": 0
   },
   "Kendra Scott": {
@@ -745,7 +759,7 @@
    "board": "kickmaker",
    "matched": 0,
    "ok": true,
-   "seconds": 17.4,
+   "seconds": 1.0,
    "total": 39
   },
   "Kong": {
@@ -753,7 +767,7 @@
    "board": "kong",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 121
   },
   "Last Energy": {
@@ -761,7 +775,7 @@
    "board": "last-energy",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 1.2,
    "total": 25
   },
   "Level": {
@@ -769,7 +783,7 @@
    "board": "level",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 26
   },
   "Light": {
@@ -777,7 +791,7 @@
    "board": "light",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 8
   },
   "Lightspeed Systems": {
@@ -809,7 +823,7 @@
    "board": "logicmonitor",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 40
   },
   "Luxury Presence": {
@@ -817,7 +831,7 @@
    "board": "luxurypresence",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.8,
    "total": 22
   },
   "Manychat": {
@@ -825,7 +839,7 @@
    "board": "manychat",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 0
   },
   "Miro": {
@@ -841,7 +855,7 @@
    "board": "mitsogoinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 39
   },
   "Modern Intelligence": {
@@ -849,7 +863,7 @@
    "board": "ModernIntelligence",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.6,
    "total": 5
   },
   "Mongodb": {
@@ -866,14 +880,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.5,
-   "total": 192
+   "total": 191
   },
   "Mudflap": {
    "ats": "ashby",
    "board": "mudflap",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 22
   },
   "Mythic": {
@@ -881,7 +895,7 @@
    "board": "mythic-ai.com",
    "matched": 0,
    "ok": true,
-   "seconds": 8.9,
+   "seconds": 0.7,
    "total": 29
   },
   "NODA AI": {
@@ -895,8 +909,10 @@
   "NVIDIA": {
    "ats": "workday",
    "board": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 12.6,
+   "total": 209
   },
   "NXP Semiconductors": {
    "ats": "workday",
@@ -925,7 +941,7 @@
    "board": "nominal",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 0
   },
   "Notion": {
@@ -981,7 +997,7 @@
    "board": "Outpost",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 13
   },
   "Ownwell": {
@@ -997,7 +1013,7 @@
    "board": "partly.com",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 28
   },
   "PatSnap": {
@@ -1005,7 +1021,7 @@
    "board": "patsnap",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 2.7,
    "total": 0
   },
   "Pigment": {
@@ -1013,7 +1029,7 @@
    "board": "pigment",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 2.5,
    "total": 128
   },
   "Ping Identity": {
@@ -1021,7 +1037,7 @@
    "board": "pingidentity",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 66
   },
   "Placer.ai": {
@@ -1045,14 +1061,16 @@
    "board": "procore.wd12.myworkdayjobs.com/Procore_External_Careers",
    "matched": 1,
    "ok": true,
-   "seconds": 5.9,
+   "seconds": 7.4,
    "total": 113
   },
   "Q2": {
    "ats": "workday",
    "board": "q2ebanking.wd5.myworkdayjobs.com/q2",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 6.6,
+   "total": 59
   },
   "Qualia": {
    "ats": "greenhouse",
@@ -1067,7 +1085,7 @@
    "board": "roller",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 19
   },
   "Ramp": {
@@ -1075,7 +1093,7 @@
    "board": "ramp",
    "matched": 1,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 183
   },
   "RealWork Labs": {
@@ -1083,7 +1101,7 @@
    "board": "realworklabs",
    "matched": 0,
    "ok": true,
-   "seconds": 1.6,
+   "seconds": 0.4,
    "total": 0
   },
   "Red Oak": {
@@ -1091,7 +1109,7 @@
    "board": "red-oak",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 8
   },
   "Redis": {
@@ -1099,7 +1117,7 @@
    "board": "redis",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 29
   },
   "Reflex": {
@@ -1115,7 +1133,7 @@
    "board": "restaurant365",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 1.0,
    "total": 42
   },
   "Resurgent Industries": {
@@ -1123,7 +1141,7 @@
    "board": "resurgent-industries",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 15
   },
   "Rethink": {
@@ -1139,7 +1157,7 @@
    "board": "rho",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 49
   },
   "Ridgeline": {
@@ -1179,7 +1197,7 @@
    "board": "rubrik",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 231
   },
   "SQUIRE": {
@@ -1187,7 +1205,7 @@
    "board": "getsquire",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.4,
    "total": 0
   },
   "SafetyCulture": {
@@ -1195,21 +1213,23 @@
    "board": "safetyculture-2",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "total": 0
   },
   "SailPoint": {
    "ats": "workday",
    "board": "sailpoint.wd1.myworkdayjobs.com/SailPoint",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 7.1,
+   "total": 85
   },
   "Salesforce": {
    "ats": "workday",
    "board": "salesforce.wd12.myworkdayjobs.com/External_Career_Site",
    "matched": 0,
    "ok": true,
-   "seconds": 7.4,
+   "seconds": 7.2,
    "total": 134
   },
   "Samsara": {
@@ -1218,13 +1238,15 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.4,
-   "total": 294
+   "total": 297
   },
   "Samsung Semiconductor": {
    "ats": "workday",
    "board": "sec.wd3.myworkdayjobs.com/Samsung_Careers",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 14.8,
+   "total": 181
   },
   "Saronic": {
    "ats": "ashby",
@@ -1239,7 +1261,7 @@
    "board": "scaffold",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 6
   },
   "SecurityScorecard": {
@@ -1263,7 +1285,7 @@
    "board": "Serval",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 69
   },
   "Seven AI": {
@@ -1271,7 +1293,7 @@
    "board": "sevenai",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 45
   },
   "ShopBack": {
@@ -1279,7 +1301,7 @@
    "board": "shopback-2",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.8,
    "total": 61
   },
   "Siete Foods": {
@@ -1287,7 +1309,7 @@
    "board": "sietefoods-2",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "total": 10
   },
   "Signpost": {
@@ -1311,7 +1333,7 @@
    "board": "silktide",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.1,
    "total": 0
   },
   "Sitetracker": {
@@ -1319,7 +1341,7 @@
    "board": "sitetracker",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "total": 7
   },
   "Skimmer": {
@@ -1335,7 +1357,7 @@
    "board": "skyways",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.9,
    "total": 18
   },
   "Snowflake": {
@@ -1351,7 +1373,7 @@
    "board": "sonarsource",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 1.5,
    "total": 111
   },
   "SpaceX": {
@@ -1359,7 +1381,7 @@
    "board": "spacex",
    "matched": 0,
    "ok": true,
-   "seconds": 1.7,
+   "seconds": 1.8,
    "total": 2891
   },
   "SpotOn": {
@@ -1367,7 +1389,7 @@
    "board": "spoton",
    "matched": 1,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.9,
    "total": 69
   },
   "SpyCloud": {
@@ -1383,7 +1405,7 @@
    "board": "steadily",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.5,
    "total": 31
   },
   "Strategy (MicroStrategy)": {
@@ -1391,7 +1413,7 @@
    "board": "MicroStrategy1",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.5,
    "total": 39
   },
   "SunWorks Landscape Partners": {
@@ -1399,7 +1421,7 @@
    "board": "sunworks",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 17
   },
   "T1 Energy": {
@@ -1407,7 +1429,7 @@
    "board": "t1energy",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.3,
    "total": 60
   },
   "TSMG": {
@@ -1415,7 +1437,7 @@
    "board": "tsmg",
    "matched": 0,
    "ok": true,
-   "seconds": 2.1,
+   "seconds": 2.6,
    "total": 4502
   },
   "TTEC Digital": {
@@ -1423,7 +1445,7 @@
    "board": "ttecdigital",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.8,
    "total": 57
   },
   "Talkdesk": {
@@ -1431,7 +1453,7 @@
    "board": "talkdesk2",
    "matched": 1,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "total": 40
   },
   "Tavily": {
@@ -1445,15 +1467,15 @@
    "board": "tecovas",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
-   "total": 61
+   "seconds": 0.1,
+   "total": 60
   },
   "Tenstorrent": {
    "ats": "greenhouse",
    "board": "tenstorrent",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 0.2,
    "total": 153
   },
   "The American Housing Corporation": {
@@ -1461,7 +1483,7 @@
    "board": "american-housing",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "total": 16
   },
   "The People Brand": {
@@ -1469,7 +1491,7 @@
    "board": "thepeoplebrand",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.7,
    "total": 20
   },
   "Theori": {
@@ -1477,7 +1499,7 @@
    "board": "theori",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "total": 5
   },
   "Trunk Tools": {
@@ -1485,7 +1507,7 @@
    "board": "Trunk%20Tools",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "total": 9
   },
   "TrustRadius": {
@@ -1493,7 +1515,7 @@
    "board": "TrustRadius",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 4
   },
   "UpGuard Inc.": {
@@ -1501,7 +1523,7 @@
    "board": "upguard",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 19
   },
   "Upstart": {
@@ -1515,8 +1537,10 @@
   "Visa": {
    "ats": "workday",
    "board": "visa.wd5.myworkdayjobs.com/Visa",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 10.4,
+   "total": 122
   },
   "VulnCheck": {
    "ats": "greenhouse",
@@ -1531,7 +1555,7 @@
    "board": "Way",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "total": 10
   },
   "Weedmaps": {
@@ -1553,22 +1577,24 @@
    "board": "Wise",
    "matched": 0,
    "ok": true,
-   "seconds": 1.5,
-   "total": 418
+   "seconds": 1.6,
+   "total": 417
   },
   "Wursta": {
    "ats": "ashby",
    "board": "wursta",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 6
   },
   "YETI": {
    "ats": "workday",
    "board": "yeticoolers.wd5.myworkdayjobs.com/YETI",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 6.9,
+   "total": 66
   },
   "ZenBusiness": {
    "ats": "greenhouse",
@@ -1589,8 +1615,10 @@
   "eBay": {
    "ats": "workday",
    "board": "ebay.wd5.myworkdayjobs.com/apply",
-   "error": "Expecting value: line 1 column 1 (char 0)",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 10.3,
+   "total": 153
   },
   "ePayPolicy": {
    "ats": "ashby",
@@ -1605,7 +1633,7 @@
    "board": "inkind",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 8
   },
   "n8n": {
@@ -1625,5 +1653,5 @@
    "total": 28
   }
  },
- "updated_at": "2026-11-28T07:50:04.561989+00:00"
+ "updated_at": "2026-11-28T17:33:30.938740+00:00"
 }
