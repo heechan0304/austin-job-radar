@@ -5,7 +5,7 @@
    "board": "1Password",
    "matched": 0,
    "ok": true,
-   "seconds": 1.3,
+   "seconds": 0.2,
    "total": 73
   },
   "2K": {
@@ -13,7 +13,7 @@
    "board": "2k",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "total": 82
   },
   "6sense": {
@@ -21,7 +21,7 @@
    "board": "6sense",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "total": 36
   },
   "AWL (All Web Leads)": {
@@ -29,7 +29,7 @@
    "board": "allwebleads",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 8
   },
   "Abode Money": {
@@ -45,7 +45,7 @@
    "board": "aceable",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 0
   },
   "Adthena": {
@@ -70,14 +70,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.2,
-   "total": 514
+   "total": 516
   },
   "AlertMedia": {
    "ats": "greenhouse",
    "board": "alertmedia",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.6,
    "total": 20
   },
   "Allen Control Systems": {
@@ -85,7 +85,7 @@
    "board": "allen-control-systems",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 20
   },
   "Ambiq": {
@@ -93,7 +93,7 @@
    "board": "ambiqmicroinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 37
   },
   "Amplitude": {
@@ -113,7 +113,7 @@
    "board": "apptronik",
    "matched": 1,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 87
   },
   "Arista Networks": {
@@ -121,7 +121,7 @@
    "board": "aristanetworks",
    "matched": 0,
    "ok": true,
-   "seconds": 1.0,
+   "seconds": 0.9,
    "total": 223
   },
   "Arrive Logistics": {
@@ -129,7 +129,7 @@
    "board": "arrivelogistics",
    "matched": 0,
    "ok": true,
-   "seconds": 1.1,
+   "seconds": 6.1,
    "total": 67
   },
   "Asure Software": {
@@ -137,7 +137,7 @@
    "board": "asuresoftware",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 1
   },
   "Auctane": {
@@ -145,15 +145,15 @@
    "board": "auctane",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
-   "total": 23
+   "seconds": 0.4,
+   "total": 22
   },
   "Austin Sensing Company": {
    "ats": "ashby",
    "board": "austinsensing",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 15
   },
   "Avride": {
@@ -161,7 +161,7 @@
    "board": "avride",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "total": 54
   },
   "Backflip": {
@@ -169,7 +169,7 @@
    "board": "backflip",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 1
   },
   "Base Power Company": {
@@ -177,7 +177,7 @@
    "board": "base-power",
    "matched": 6,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 206
   },
   "Bazaarvoice": {
@@ -185,7 +185,7 @@
    "board": "bazaarvoice",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 0.9,
    "total": 10
   },
   "BetterUp": {
@@ -216,14 +216,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.4,
-   "total": 141
+   "total": 139
   },
   "Braze": {
    "ats": "greenhouse",
    "board": "braze",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.8,
    "total": 380
   },
   "Brevo": {
@@ -231,7 +231,7 @@
    "board": "brevo",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 4.2,
    "total": 16
   },
   "Brex": {
@@ -247,7 +247,7 @@
    "board": "bumbleinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "total": 0
   },
   "BusPatrol": {
@@ -255,7 +255,7 @@
    "board": "buspatrol",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.1,
    "total": 20
   },
   "Canva": {
@@ -263,7 +263,7 @@
    "board": "Canva",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "total": 35
   },
   "CaptivateIQ": {
@@ -271,7 +271,7 @@
    "board": "captivateiq",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 14.4,
    "total": 19
   },
   "Cart.com": {
@@ -279,7 +279,7 @@
    "board": "wd1.myworkdaysite.com/recruiting/cart/Cart",
    "matched": 0,
    "ok": true,
-   "seconds": 2.4,
+   "seconds": 2.3,
    "total": 24
   },
   "Century Communities": {
@@ -287,7 +287,7 @@
    "board": "centurycommunitiesinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 41
   },
   "CesiumAstro": {
@@ -295,8 +295,8 @@
    "board": "CesiumAstro",
    "matched": 1,
    "ok": true,
-   "seconds": 1.3,
-   "total": 388
+   "seconds": 1.4,
+   "total": 386
   },
   "Charles Schwab": {
    "ats": "workday",
@@ -309,7 +309,7 @@
    "board": "charterup",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 20
   },
   "Chime": {
@@ -325,7 +325,7 @@
    "board": "civitech",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 3.0,
    "total": 9
   },
   "Clear": {
@@ -341,7 +341,7 @@
    "board": "cloudflare",
    "matched": 1,
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 0.7,
    "total": 538
   },
   "Cohere": {
@@ -349,7 +349,7 @@
    "board": "cohere",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.0,
    "total": 113
   },
   "Commvault": {
@@ -365,7 +365,7 @@
    "board": "confluent",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 0
   },
   "Contoro Robotics": {
@@ -373,7 +373,7 @@
    "board": "contoro",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.4,
    "total": 15
   },
   "CrowdStrike": {
@@ -403,7 +403,7 @@
    "board": "drweng",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 149
   },
   "Datadog": {
@@ -411,15 +411,15 @@
    "board": "datadog",
    "matched": 0,
    "ok": true,
-   "seconds": 0.9,
-   "total": 387
+   "seconds": 0.5,
+   "total": 389
   },
   "Decagon": {
    "ats": "ashby",
    "board": "decagon",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.0,
    "total": 92
   },
   "Dell Technologies": {
@@ -441,23 +441,23 @@
    "board": "dialpad",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
-   "total": 17
+   "seconds": 0.1,
+   "total": 16
   },
   "DoorDash": {
    "ats": "greenhouse",
    "board": "doordashusa",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
-   "total": 399
+   "seconds": 0.5,
+   "total": 400
   },
   "Doxel": {
    "ats": "lever",
    "board": "doxel",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.7,
    "total": 15
   },
   "Drover": {
@@ -465,7 +465,7 @@
    "board": "workshop-hiring",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 6
   },
   "Dun & Bradstreet": {
@@ -473,8 +473,8 @@
    "board": "dnb",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
-   "total": 91
+   "seconds": 0.9,
+   "total": 88
   },
   "Enverus": {
    "ats": "workday",
@@ -495,7 +495,7 @@
    "board": "esper",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "total": 8
   },
   "Expedia Group": {
@@ -509,7 +509,7 @@
    "board": "Fab2",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 55
   },
   "Fictiv/MISUMI Americas": {
@@ -525,7 +525,7 @@
    "board": "filescom",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 3
   },
   "Flex": {
@@ -547,8 +547,8 @@
    "board": "flynncompanies",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
-   "total": 140
+   "seconds": 0.9,
+   "total": 137
   },
   "Forcepoint": {
    "ats": "workday",
@@ -561,7 +561,7 @@
    "board": "foth",
    "matched": 0,
    "ok": true,
-   "seconds": 1.0,
+   "seconds": 0.7,
    "total": 60
   },
   "G2": {
@@ -569,8 +569,8 @@
    "board": "g2",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
-   "total": 44
+   "seconds": 0.0,
+   "total": 43
   },
   "GOLF+": {
    "ats": "lever",
@@ -599,8 +599,8 @@
    "board": "gopuff",
    "matched": 0,
    "ok": true,
-   "seconds": 1.9,
-   "total": 751
+   "seconds": 1.3,
+   "total": 752
   },
   "Graphcore": {
    "ats": "greenhouse",
@@ -615,7 +615,7 @@
    "board": "hcompany",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 27
   },
   "Hadrian Automation": {
@@ -631,7 +631,7 @@
    "board": "handoff",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.8,
    "total": 12
   },
   "Homeward": {
@@ -639,7 +639,7 @@
    "board": "homeward",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 2
   },
   "Hudson River Trading": {
@@ -679,7 +679,7 @@
    "board": "infinitumelectric",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 10
   },
   "Inorsa": {
@@ -699,7 +699,7 @@
    "board": "interface",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 3
   },
   "Intersect": {
@@ -707,8 +707,8 @@
    "board": "intersect",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
-   "total": 29
+   "seconds": 0.8,
+   "total": 28
   },
   "Jabil": {
    "ats": "workday",
@@ -741,7 +741,7 @@
    "board": "kickmaker",
    "matched": 0,
    "ok": true,
-   "seconds": 3.9,
+   "seconds": 10.5,
    "total": 48
   },
   "Kong": {
@@ -750,14 +750,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.0,
-   "total": 116
+   "total": 118
   },
   "Last Energy": {
    "ats": "lever",
    "board": "last-energy",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "total": 24
   },
   "Level": {
@@ -765,8 +765,8 @@
    "board": "level",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
-   "total": 26
+   "seconds": 0.0,
+   "total": 24
   },
   "Light": {
    "ats": "ashby",
@@ -781,7 +781,7 @@
    "board": "lightspeedsystems",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 6
   },
   "Line2": {
@@ -806,14 +806,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.1,
-   "total": 40
+   "total": 39
   },
   "Luxury Presence": {
    "ats": "lever",
    "board": "luxurypresence",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 1.2,
    "total": 23
   },
   "Manychat": {
@@ -821,7 +821,7 @@
    "board": "manychat",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 0
   },
   "Miro": {
@@ -845,7 +845,7 @@
    "board": "ModernIntelligence",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "total": 4
   },
   "Mongodb": {
@@ -854,15 +854,15 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.3,
-   "total": 428
+   "total": 427
   },
   "Motive": {
    "ats": "greenhouse",
    "board": "gomotive",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
-   "total": 190
+   "seconds": 0.3,
+   "total": 189
   },
   "Mudflap": {
    "ats": "ashby",
@@ -877,7 +877,7 @@
    "board": "mythic-ai.com",
    "matched": 0,
    "ok": true,
-   "seconds": 2.0,
+   "seconds": 0.6,
    "total": 28
   },
   "NODA AI": {
@@ -906,7 +906,7 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.2,
-   "total": 242
+   "total": 238
   },
   "NetBrain": {
    "ats": "greenhouse",
@@ -921,7 +921,7 @@
    "board": "nominal",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 2.9,
    "total": 0
   },
   "Notion": {
@@ -929,8 +929,8 @@
    "board": "notion",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
-   "total": 177
+   "seconds": 0.0,
+   "total": 176
   },
   "Odeko": {
    "ats": "greenhouse",
@@ -938,14 +938,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.1,
-   "total": 32
+   "total": 31
   },
   "OneCrew": {
    "ats": "ashby",
    "board": "onecrew",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 4
   },
   "Onnit": {
@@ -985,7 +985,7 @@
    "board": "ownwell",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 16
   },
   "Partly": {
@@ -993,7 +993,7 @@
    "board": "partly.com",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 29
   },
   "PatSnap": {
@@ -1007,8 +1007,8 @@
    "board": "pigment",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
-   "total": 127
+   "seconds": 0.9,
+   "total": 126
   },
   "Ping Identity": {
    "ats": "greenhouse",
@@ -1016,7 +1016,7 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.1,
-   "total": 70
+   "total": 69
   },
   "Placer.ai": {
    "ats": "greenhouse",
@@ -1031,7 +1031,7 @@
    "board": "prelim",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 7
   },
   "Procore": {
@@ -1051,7 +1051,7 @@
    "board": "qualia",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 2
   },
   "ROLLER": {
@@ -1075,7 +1075,7 @@
    "board": "realworklabs",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "total": 0
   },
   "Red Oak": {
@@ -1083,7 +1083,7 @@
    "board": "red-oak",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 9
   },
   "Redis": {
@@ -1091,7 +1091,7 @@
    "board": "redis",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 29
   },
   "Reflex": {
@@ -1099,7 +1099,7 @@
    "board": "reflex",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 2
   },
   "Restaurant365": {
@@ -1107,7 +1107,7 @@
    "board": "restaurant365",
    "matched": 0,
    "ok": true,
-   "seconds": 1.0,
+   "seconds": 1.2,
    "total": 38
   },
   "Resurgent Industries": {
@@ -1115,7 +1115,7 @@
    "board": "resurgent-industries",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 15
   },
   "Rethink": {
@@ -1123,7 +1123,7 @@
    "board": "Rethink",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 4
   },
   "Rho": {
@@ -1131,7 +1131,7 @@
    "board": "rho",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 49
   },
   "Ridgeline": {
@@ -1155,7 +1155,7 @@
    "board": "roku",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 86
   },
   "Rox Data Corp": {
@@ -1171,15 +1171,15 @@
    "board": "rubrik",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
-   "total": 229
+   "seconds": 0.2,
+   "total": 228
   },
   "SQUIRE": {
    "ats": "lever",
    "board": "getsquire",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "total": 0
   },
   "SafetyCulture": {
@@ -1187,7 +1187,7 @@
    "board": "safetyculture-2",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.6,
    "total": 0
   },
   "SailPoint": {
@@ -1207,8 +1207,8 @@
    "board": "samsara",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
-   "total": 298
+   "seconds": 0.3,
+   "total": 297
   },
   "Samsung Semiconductor": {
    "ats": "workday",
@@ -1221,8 +1221,8 @@
    "board": "saronic",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
-   "total": 323
+   "seconds": 0.1,
+   "total": 324
   },
   "Scaffold": {
    "ats": "ashby",
@@ -1253,7 +1253,7 @@
    "board": "Serval",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 72
   },
   "Seven AI": {
@@ -1261,7 +1261,7 @@
    "board": "sevenai",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 43
   },
   "ShopBack": {
@@ -1269,15 +1269,15 @@
    "board": "shopback-2",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
-   "total": 59
+   "seconds": 0.8,
+   "total": 58
   },
   "Siete Foods": {
    "ats": "lever",
    "board": "sietefoods-2",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 1.3,
    "total": 10
   },
   "Signpost": {
@@ -1285,7 +1285,7 @@
    "board": "signpost",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 2
   },
   "Silicon Hills": {
@@ -1293,7 +1293,7 @@
    "board": "siliconhills",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 1
   },
   "Silktide": {
@@ -1309,15 +1309,15 @@
    "board": "sitetracker",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
-   "total": 10
+   "seconds": 0.6,
+   "total": 11
   },
   "Skimmer": {
    "ats": "ashby",
    "board": "skimmer",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 2
   },
   "Skyways": {
@@ -1325,7 +1325,7 @@
    "board": "skyways",
    "matched": 0,
    "ok": true,
-   "seconds": 0.9,
+   "seconds": 0.6,
    "total": 18
   },
   "Snowflake": {
@@ -1334,14 +1334,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.1,
-   "total": 394
+   "total": 395
   },
   "Sonar": {
    "ats": "lever",
    "board": "sonarsource",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 1.4,
    "total": 115
   },
   "SpaceX": {
@@ -1350,14 +1350,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 2.7,
-   "total": 3326
+   "total": 3321
   },
   "SpotOn": {
    "ats": "ashby",
    "board": "spoton",
    "matched": 1,
    "ok": true,
-   "seconds": 1.1,
+   "seconds": 0.0,
    "total": 68
   },
   "SpyCloud": {
@@ -1365,7 +1365,7 @@
    "board": "spycloud",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "total": 11
   },
   "Steadily": {
@@ -1373,7 +1373,7 @@
    "board": "steadily",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.0,
    "total": 29
   },
   "Strategy (MicroStrategy)": {
@@ -1381,15 +1381,15 @@
    "board": "MicroStrategy1",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
-   "total": 37
+   "seconds": 0.5,
+   "total": 38
   },
   "SunWorks Landscape Partners": {
    "ats": "greenhouse",
    "board": "sunworks",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 17
   },
   "T1 Energy": {
@@ -1405,7 +1405,7 @@
    "board": "tsmg",
    "matched": 0,
    "ok": true,
-   "seconds": 8.7,
+   "seconds": 13.2,
    "total": 4514
   },
   "TTEC Digital": {
@@ -1413,7 +1413,7 @@
    "board": "ttecdigital",
    "matched": 0,
    "ok": true,
-   "seconds": 1.5,
+   "seconds": 1.0,
    "total": 57
   },
   "Talkdesk": {
@@ -1421,7 +1421,7 @@
    "board": "talkdesk2",
    "matched": 1,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "total": 40
   },
   "Tavily": {
@@ -1435,7 +1435,7 @@
    "board": "tecovas",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "total": 42
   },
   "Tenstorrent": {
@@ -1443,7 +1443,7 @@
    "board": "tenstorrent",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.6,
    "total": 137
   },
   "The American Housing Corporation": {
@@ -1459,7 +1459,7 @@
    "board": "thepeoplebrand",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "total": 10
   },
   "Theori": {
@@ -1467,7 +1467,7 @@
    "board": "theori",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "total": 4
   },
   "Trunk Tools": {
@@ -1475,7 +1475,7 @@
    "board": "Trunk%20Tools",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.5,
    "total": 9
   },
   "TrustRadius": {
@@ -1491,7 +1491,7 @@
    "board": "upguard",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "total": 20
   },
   "Upstart": {
@@ -1499,7 +1499,7 @@
    "board": "upstart",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "total": 73
   },
   "Visa": {
@@ -1513,7 +1513,7 @@
    "board": "vulncheck",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 10
   },
   "Way": {
@@ -1521,7 +1521,7 @@
    "board": "Way",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.8,
    "total": 7
   },
   "Weedmaps": {
@@ -1529,7 +1529,7 @@
    "board": "weedmaps77",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 6
   },
   "Whole Foods Market": {
@@ -1544,7 +1544,7 @@
    "matched": 0,
    "ok": true,
    "seconds": 1.1,
-   "total": 395
+   "total": 399
   },
   "Wursta": {
    "ats": "ashby",
@@ -1565,7 +1565,7 @@
    "board": "zenbusiness",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 3
   },
   "Zipline": {
@@ -1595,7 +1595,7 @@
    "board": "inkind",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "total": 6
   },
   "n8n": {
@@ -1604,16 +1604,16 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.1,
-   "total": 83
+   "total": 82
   },
   "webAI": {
    "ats": "ashby",
    "board": "webAI",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 26
   }
  },
- "updated_at": "2026-12-04T04:17:56.508570+00:00"
+ "updated_at": "2026-12-04T14:52:25.261917+00:00"
 }
