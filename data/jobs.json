@@ -1,7 +1,7 @@
 {
  "active_jobs": 14,
  "companies_checked": 209,
- "companies_ok": 182,
+ "companies_ok": 183,
  "jobs": {
   "ashby:base-power:35b85c17-d6bc-4645-83f0-782049febce7": {
    "active": true,
@@ -15,7 +15,7 @@
    "id": "ashby:base-power:35b85c17-d6bc-4645-83f0-782049febce7",
    "industry": "Energy technology / software platform",
    "key": "8e7a770f3799b05e",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Austin, TX",
    "location_type": "Austin",
    "matched_skills": [
@@ -42,7 +42,7 @@
    "id": "ashby:base-power:4329a64f-3d9c-46a3-9bf8-4daeb7dce70a",
    "industry": "Energy technology / software platform",
    "key": "8d1b3de39c121039",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Austin, TX",
    "location_type": "Austin",
    "matched_skills": [
@@ -70,7 +70,7 @@
    "id": "ashby:base-power:790b1775-b432-482f-882f-fb1736a04f35",
    "industry": "Energy technology / software platform",
    "key": "9d4024df3994e96b",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Austin, TX",
    "location_type": "Austin",
    "matched_skills": [
@@ -97,7 +97,7 @@
    "id": "ashby:base-power:942de53d-3698-49c1-baad-f8794c6f842c",
    "industry": "Energy technology / software platform",
    "key": "64393bb9a3c4f18b",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Austin, TX",
    "location_type": "Austin",
    "matched_skills": [
@@ -131,7 +131,7 @@
    "id": "ashby:base-power:99eb6d15-7162-4775-a4ae-1d06f4df3a17",
    "industry": "Energy technology / software platform",
    "key": "a99c684e614fbef3",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Austin, TX",
    "location_type": "Austin",
    "matched_skills": [
@@ -214,7 +214,7 @@
    "id": "ashby:base-power:dd564fc5-e380-49d2-a0b4-8fce4f59c6a4",
    "industry": "Energy technology / software platform",
    "key": "1a4fef15d5141601",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Austin, TX",
    "location_type": "Austin",
    "matched_skills": [
@@ -244,7 +244,7 @@
    "id": "ashby:base-power:f9607bef-8420-4270-b66b-9c87b81ff8d7",
    "industry": "Energy technology / software platform",
    "key": "3ba36f2cc2eee173",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Austin, TX",
    "location_type": "Austin",
    "matched_skills": [
@@ -305,7 +305,7 @@
    "id": "ashby:fluidstack:821fdf35-818a-4d17-8f50-21c41f802aa6",
    "industry": "AI cloud infrastructure",
    "key": "f2c7596e2855a34b",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "New York, NY, San Francisco, CA, Austin, TX",
    "location_type": "Austin",
    "matched_skills": [
@@ -362,7 +362,7 @@
    "id": "ashby:ramp:b18f851e-8784-452f-9eb1-43b57e8c2871",
    "industry": "Business finance and corporate spend management software",
    "key": "a08b73532515cf45",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "New York, NY (HQ), San Francisco, CA, Remote",
    "location_type": "Remote (US)",
    "matched_skills": [
@@ -426,7 +426,7 @@
    "id": "ashby:spoton:475cae53-4745-4e85-9753-72904c199be3",
    "industry": "Restaurant commerce and payments",
    "key": "2863443a41318491",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland, Remote",
    "location_type": "Remote (US)",
    "matched_skills": [
@@ -487,7 +487,7 @@
    "id": "greenhouse:apptronik:6227425004",
    "industry": "Robotics / AI",
    "key": "77c5f9413c187e32",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Remote US, Austin, TX",
    "location_type": "Austin / Remote",
    "matched_skills": [
@@ -516,7 +516,7 @@
    "id": "greenhouse:cloudflare:8278383",
    "industry": "cloud connectivity/cybersecurity",
    "key": "c046808d8a3ae915",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Hybrid, Austin, TX, United States",
    "location_type": "Austin (Hybrid)",
    "matched_skills": [
@@ -689,7 +689,7 @@
    "id": "greenhouse:talkdesk2:8186832",
    "industry": "Customer-experience SaaS",
    "key": "9aa1d89e269f0a7b",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Remote, USA (Remote)",
    "location_type": "Remote (US)",
    "matched_skills": [
@@ -721,7 +721,7 @@
    "id": "lever:CesiumAstro:d7a3ee1e-86fc-4fdb-9e3e-0469499591bd",
    "industry": "aerospace technology",
    "key": "ae429c5124530ae8",
-   "last_seen": "2026-12-05T07:47:43.804756+00:00",
+   "last_seen": "2026-12-05T18:00:09.173604+00:00",
    "location": "Austin, TX",
    "location_type": "Austin",
    "matched_skills": [
@@ -824,6 +824,6 @@
    "years_required": 2
   }
  },
- "new_this_run": 1,
- "updated_at": "2026-12-05T07:47:43.804756+00:00"
+ "new_this_run": 0,
+ "updated_at": "2026-12-05T18:00:09.173604+00:00"
 }
