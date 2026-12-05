@@ -5,7 +5,7 @@
    "board": "1Password",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "total": 72
   },
   "2K": {
@@ -14,14 +14,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.3,
-   "total": 82
+   "total": 83
   },
   "6sense": {
    "ats": "greenhouse",
    "board": "6sense",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 38
   },
   "AWL (All Web Leads)": {
@@ -37,7 +37,7 @@
    "board": "Abode%20Money",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 11
   },
   "Aceable": {
@@ -45,7 +45,7 @@
    "board": "aceable",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 0
   },
   "Adthena": {
@@ -53,7 +53,7 @@
    "board": "adthena",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 9
   },
   "Airtable": {
@@ -77,7 +77,7 @@
    "board": "alertmedia",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 19
   },
   "Allen Control Systems": {
@@ -85,7 +85,7 @@
    "board": "allen-control-systems",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 20
   },
   "Ambiq": {
@@ -114,14 +114,14 @@
    "matched": 1,
    "ok": true,
    "seconds": 0.3,
-   "total": 86
+   "total": 81
   },
   "Arista Networks": {
    "ats": "smartrecruiters",
    "board": "aristanetworks",
    "matched": 0,
    "ok": true,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "total": 222
   },
   "Arrive Logistics": {
@@ -129,7 +129,7 @@
    "board": "arrivelogistics",
    "matched": 0,
    "ok": true,
-   "seconds": 4.0,
+   "seconds": 0.6,
    "total": 68
   },
   "Asure Software": {
@@ -137,7 +137,7 @@
    "board": "asuresoftware",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 1
   },
   "Auctane": {
@@ -159,31 +159,31 @@
    "board": "avride",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
-   "total": 54
+   "seconds": 0.2,
+   "total": 53
   },
   "Backflip": {
    "ats": "ashby",
    "board": "backflip",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 1
   },
   "Base Power Company": {
    "ats": "ashby",
    "board": "base-power",
-   "matched": 6,
+   "matched": 7,
    "ok": true,
-   "seconds": 0.1,
-   "total": 206
+   "seconds": 0.3,
+   "total": 207
   },
   "Bazaarvoice": {
    "ats": "lever",
    "board": "bazaarvoice",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.4,
    "total": 10
   },
   "BetterUp": {
@@ -197,15 +197,17 @@
   "BigCommerce": {
    "ats": "workday",
    "board": "bigcommerce.wd12.myworkdayjobs.com/Commerce",
-   "error": "HTTP Error 429: Too Many Requests",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 2.7,
+   "total": 13
   },
   "Boom": {
    "ats": "ashby",
    "board": "boom",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 9
   },
   "Box": {
@@ -213,15 +215,15 @@
    "board": "boxinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
-   "total": 142
+   "seconds": 0.3,
+   "total": 144
   },
   "Braze": {
    "ats": "greenhouse",
    "board": "braze",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.8,
    "total": 389
   },
   "Brevo": {
@@ -229,7 +231,7 @@
    "board": "brevo",
    "matched": 0,
    "ok": true,
-   "seconds": 2.3,
+   "seconds": 0.5,
    "total": 16
   },
   "Brex": {
@@ -237,7 +239,7 @@
    "board": "brex",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.6,
    "total": 262
   },
   "Bumble": {
@@ -245,7 +247,7 @@
    "board": "bumbleinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.1,
    "total": 0
   },
   "BusPatrol": {
@@ -253,7 +255,7 @@
    "board": "buspatrol",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.7,
    "total": 20
   },
   "Canva": {
@@ -261,7 +263,7 @@
    "board": "Canva",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "total": 35
   },
   "CaptivateIQ": {
@@ -269,23 +271,21 @@
    "board": "captivateiq",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.1,
    "total": 0
   },
   "Cart.com": {
    "ats": "workday",
    "board": "wd1.myworkdaysite.com/recruiting/cart/Cart",
-   "matched": 0,
-   "ok": true,
-   "seconds": 4.8,
-   "total": 24
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "ok": false
   },
   "Century Communities": {
    "ats": "greenhouse",
    "board": "centurycommunitiesinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 39
   },
   "CesiumAstro": {
@@ -293,13 +293,13 @@
    "board": "CesiumAstro",
    "matched": 1,
    "ok": true,
-   "seconds": 2.0,
-   "total": 386
+   "seconds": 0.7,
+   "total": 389
   },
   "Charles Schwab": {
    "ats": "workday",
    "board": "schwab.wd1.myworkdayjobs.com/External",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 422: Unprocessable Entity",
    "ok": false
   },
   "CharterUP": {
@@ -307,7 +307,7 @@
    "board": "charterup",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "total": 24
   },
   "Chime": {
@@ -315,15 +315,15 @@
    "board": "chime",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
-   "total": 78
+   "seconds": 0.5,
+   "total": 77
   },
   "Civitech": {
    "ats": "lever",
    "board": "civitech",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 1.1,
    "total": 9
   },
   "Clear": {
@@ -331,7 +331,7 @@
    "board": "clearfield",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 19
   },
   "Cloudflare": {
@@ -339,7 +339,7 @@
    "board": "cloudflare",
    "matched": 1,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.9,
    "total": 539
   },
   "Cohere": {
@@ -347,7 +347,7 @@
    "board": "cohere",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 113
   },
   "Commvault": {
@@ -355,7 +355,7 @@
    "board": "commvault",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "total": 59
   },
   "Confluent": {
@@ -363,7 +363,7 @@
    "board": "confluent",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 0
   },
   "Contoro Robotics": {
@@ -371,7 +371,7 @@
    "board": "contoro",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "total": 15
   },
   "CrowdStrike": {
@@ -385,7 +385,7 @@
    "board": "cultureamp",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 22
   },
   "DISCO": {
@@ -393,7 +393,7 @@
    "board": "disco",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "total": 37
   },
   "DRW": {
@@ -401,7 +401,7 @@
    "board": "drweng",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 148
   },
   "Datadog": {
@@ -409,21 +409,21 @@
    "board": "datadog",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
-   "total": 391
+   "seconds": 0.9,
+   "total": 392
   },
   "Decagon": {
    "ats": "ashby",
    "board": "decagon",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
-   "total": 91
+   "seconds": 0.6,
+   "total": 90
   },
   "Dell Technologies": {
    "ats": "workday",
    "board": "dell.wd1.myworkdayjobs.com/External",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 422: Unprocessable Entity",
    "ok": false
   },
   "DevRev": {
@@ -439,7 +439,7 @@
    "board": "dialpad",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 20
   },
   "DoorDash": {
@@ -447,15 +447,15 @@
    "board": "doordashusa",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
-   "total": 400
+   "seconds": 0.9,
+   "total": 401
   },
   "Doxel": {
    "ats": "lever",
    "board": "doxel",
    "matched": 0,
    "ok": true,
-   "seconds": 1.4,
+   "seconds": 0.2,
    "total": 13
   },
   "Drover": {
@@ -463,7 +463,7 @@
    "board": "workshop-hiring",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.2,
    "total": 6
   },
   "Dun & Bradstreet": {
@@ -471,13 +471,13 @@
    "board": "dnb",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 0.3,
    "total": 86
   },
   "Enverus": {
    "ats": "workday",
    "board": "enverus.wd1.myworkdayjobs.com/Enverus_Careers",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 422: Unprocessable Entity",
    "ok": false
   },
   "Epic Games": {
@@ -485,7 +485,7 @@
    "board": "epicgames",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.5,
    "total": 119
   },
   "Esper": {
@@ -493,14 +493,16 @@
    "board": "esper",
    "matched": 0,
    "ok": true,
-   "seconds": 1.8,
+   "seconds": 0.1,
    "total": 7
   },
   "Expedia Group": {
    "ats": "workday",
    "board": "expedia.wd108.myworkdayjobs.com/search",
-   "error": "HTTP Error 429: Too Many Requests",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 8.4,
+   "total": 130
   },
   "Fab2": {
    "ats": "ashby",
@@ -515,7 +517,7 @@
    "board": "fictiv",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 100
   },
   "Files.com": {
@@ -529,7 +531,7 @@
   "Flex": {
    "ats": "workday",
    "board": "flextronics.wd1.myworkdayjobs.com/careers",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Expecting value: line 1 column 1 (char 0)",
    "ok": false
   },
   "Fluidstack": {
@@ -537,7 +539,7 @@
    "board": "fluidstack",
    "matched": 1,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 227
   },
   "Flynn Group of Companies": {
@@ -545,13 +547,13 @@
    "board": "flynncompanies",
    "matched": 0,
    "ok": true,
-   "seconds": 2.0,
+   "seconds": 1.2,
    "total": 138
   },
   "Forcepoint": {
    "ats": "workday",
    "board": "forcepoint.wd1.myworkdayjobs.com/external-careers",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Expecting value: line 1 column 1 (char 0)",
    "ok": false
   },
   "Foth": {
@@ -559,7 +561,7 @@
    "board": "foth",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 0.2,
    "total": 61
   },
   "G2": {
@@ -575,13 +577,13 @@
    "board": "golfscopeinc",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.1,
    "total": 0
   },
   "GlobalFoundries": {
    "ats": "workday",
    "board": "globalfoundries.wd1.myworkdayjobs.com/External",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Expecting value: line 1 column 1 (char 0)",
    "ok": false
   },
   "Gong": {
@@ -597,7 +599,7 @@
    "board": "gopuff",
    "matched": 0,
    "ok": true,
-   "seconds": 1.4,
+   "seconds": 0.8,
    "total": 753
   },
   "Graphcore": {
@@ -605,7 +607,7 @@
    "board": "graphcore",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "total": 152
   },
   "H Company": {
@@ -613,7 +615,7 @@
    "board": "hcompany",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 27
   },
   "Hadrian Automation": {
@@ -621,15 +623,15 @@
    "board": "hadrian-automation",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
-   "total": 193
+   "seconds": 0.2,
+   "total": 196
   },
   "Handoff": {
    "ats": "lever",
    "board": "handoff",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.2,
    "total": 12
   },
   "Homeward": {
@@ -638,14 +640,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.1,
-   "total": 1
+   "total": 2
   },
   "Hudson River Trading": {
    "ats": "greenhouse",
    "board": "wehrtyou",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 86
   },
   "Hyliion": {
@@ -653,7 +655,7 @@
    "board": "hyliion",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 21
   },
   "Hypori": {
@@ -661,15 +663,15 @@
    "board": "hypori",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
-   "total": 15
+   "seconds": 0.2,
+   "total": 16
   },
   "ICON": {
    "ats": "greenhouse",
    "board": "iconcareers",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 60
   },
   "Infinitum": {
@@ -677,7 +679,7 @@
    "board": "infinitumelectric",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 10
   },
   "Inorsa": {
@@ -689,7 +691,7 @@
   "Intel": {
    "ats": "workday",
    "board": "intel.wd1.myworkdayjobs.com/External",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Expecting value: line 1 column 1 (char 0)",
    "ok": false
   },
   "Interface": {
@@ -697,7 +699,7 @@
    "board": "interface",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 3
   },
   "Intersect": {
@@ -705,13 +707,13 @@
    "board": "intersect",
    "matched": 0,
    "ok": true,
-   "seconds": 2.0,
+   "seconds": 0.2,
    "total": 28
   },
   "Jabil": {
    "ats": "workday",
    "board": "jabil.wd5.myworkdayjobs.com/Jabil_Careers",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Expecting value: line 1 column 1 (char 0)",
    "ok": false
   },
   "Kakegroup": {
@@ -719,7 +721,7 @@
    "board": "kakegroup",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.1,
    "total": 0
   },
   "Kendra Scott": {
@@ -739,7 +741,7 @@
    "board": "kickmaker",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 0.2,
    "total": 48
   },
   "Kong": {
@@ -755,7 +757,7 @@
    "board": "last-energy",
    "matched": 0,
    "ok": true,
-   "seconds": 0.8,
+   "seconds": 0.1,
    "total": 25
   },
   "Level": {
@@ -763,7 +765,7 @@
    "board": "level",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 23
   },
   "Light": {
@@ -771,7 +773,7 @@
    "board": "light",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 7
   },
   "Lightspeed Systems": {
@@ -795,7 +797,7 @@
    "board": "literati",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 0
   },
   "LogicMonitor": {
@@ -803,7 +805,7 @@
    "board": "logicmonitor",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 39
   },
   "Luxury Presence": {
@@ -811,8 +813,8 @@
    "board": "luxurypresence",
    "matched": 0,
    "ok": true,
-   "seconds": 0.9,
-   "total": 23
+   "seconds": 0.1,
+   "total": 22
   },
   "Manychat": {
    "ats": "greenhouse",
@@ -843,7 +845,7 @@
    "board": "ModernIntelligence",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.1,
    "total": 4
   },
   "Mongodb": {
@@ -851,15 +853,15 @@
    "board": "mongodb",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
-   "total": 433
+   "seconds": 0.4,
+   "total": 432
   },
   "Motive": {
    "ats": "greenhouse",
    "board": "gomotive",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.6,
    "total": 188
   },
   "Mudflap": {
@@ -867,7 +869,7 @@
    "board": "mudflap",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "total": 25
   },
   "Mythic": {
@@ -875,7 +877,7 @@
    "board": "mythic-ai.com",
    "matched": 0,
    "ok": true,
-   "seconds": 1.0,
+   "seconds": 0.2,
    "total": 28
   },
   "NODA AI": {
@@ -883,13 +885,13 @@
    "board": "noda-ai",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.4,
    "total": 32
   },
   "NVIDIA": {
    "ats": "workday",
    "board": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Expecting value: line 1 column 1 (char 0)",
    "ok": false
   },
   "NXP Semiconductors": {
@@ -903,15 +905,15 @@
    "board": "TripActions",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
-   "total": 232
+   "seconds": 0.4,
+   "total": 233
   },
   "NetBrain": {
    "ats": "greenhouse",
    "board": "netbrain",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 30
   },
   "Nominal": {
@@ -919,7 +921,7 @@
    "board": "nominal",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "total": 0
   },
   "Notion": {
@@ -927,15 +929,15 @@
    "board": "notion",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
-   "total": 176
+   "seconds": 0.3,
+   "total": 177
   },
   "Odeko": {
    "ats": "greenhouse",
    "board": "odeko",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 31
   },
   "OneCrew": {
@@ -943,7 +945,7 @@
    "board": "onecrew",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 4
   },
   "Onnit": {
@@ -960,7 +962,7 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.1,
-   "total": 12
+   "total": 13
   },
   "Osano": {
    "ats": "greenhouse",
@@ -975,7 +977,7 @@
    "board": "Outpost",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "total": 13
   },
   "Ownwell": {
@@ -1005,7 +1007,7 @@
    "board": "pigment",
    "matched": 0,
    "ok": true,
-   "seconds": 5.0,
+   "seconds": 0.3,
    "total": 124
   },
   "Ping Identity": {
@@ -1021,7 +1023,7 @@
    "board": "placerlabs",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 18
   },
   "Prelim": {
@@ -1029,19 +1031,21 @@
    "board": "prelim",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 7
   },
   "Procore": {
    "ats": "workday",
    "board": "procore.wd12.myworkdayjobs.com/Procore_External_Careers",
-   "error": "HTTP Error 429: Too Many Requests",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 3.5,
+   "total": 105
   },
   "Q2": {
    "ats": "workday",
    "board": "q2ebanking.wd5.myworkdayjobs.com/q2",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Expecting value: line 1 column 1 (char 0)",
    "ok": false
   },
   "Qualia": {
@@ -1049,7 +1053,7 @@
    "board": "qualia",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 2
   },
   "ROLLER": {
@@ -1066,14 +1070,14 @@
    "matched": 1,
    "ok": true,
    "seconds": 0.1,
-   "total": 181
+   "total": 185
   },
   "RealWork Labs": {
    "ats": "lever",
    "board": "realworklabs",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 2.9,
    "total": 0
   },
   "Red Oak": {
@@ -1081,7 +1085,7 @@
    "board": "red-oak",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 9
   },
   "Redis": {
@@ -1089,7 +1093,7 @@
    "board": "redis",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 28
   },
   "Reflex": {
@@ -1105,7 +1109,7 @@
    "board": "restaurant365",
    "matched": 0,
    "ok": true,
-   "seconds": 1.0,
+   "seconds": 0.2,
    "total": 38
   },
   "Resurgent Industries": {
@@ -1113,7 +1117,7 @@
    "board": "resurgent-industries",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 14
   },
   "Rethink": {
@@ -1129,7 +1133,7 @@
    "board": "rho",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 49
   },
   "Ridgeline": {
@@ -1146,14 +1150,14 @@
    "matched": 0,
    "ok": true,
    "seconds": 0.2,
-   "total": 196
+   "total": 193
   },
   "Roku": {
    "ats": "greenhouse",
    "board": "roku",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.2,
    "total": 86
   },
   "Rox Data Corp": {
@@ -1161,7 +1165,7 @@
    "board": "Rox-Data-Corp",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "total": 41
   },
   "Rubrik": {
@@ -1177,7 +1181,7 @@
    "board": "getsquire",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "total": 0
   },
   "SafetyCulture": {
@@ -1185,7 +1189,7 @@
    "board": "safetyculture-2",
    "matched": 0,
    "ok": true,
-   "seconds": 0.4,
+   "seconds": 0.1,
    "total": 0
   },
   "SailPoint": {
@@ -1197,21 +1201,23 @@
   "Salesforce": {
    "ats": "workday",
    "board": "salesforce.wd12.myworkdayjobs.com/External_Career_Site",
-   "error": "HTTP Error 429: Too Many Requests",
-   "ok": false
+   "matched": 0,
+   "ok": true,
+   "seconds": 6.4,
+   "total": 135
   },
   "Samsara": {
    "ats": "greenhouse",
    "board": "samsara",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "total": 298
   },
   "Samsung Semiconductor": {
    "ats": "workday",
    "board": "sec.wd3.myworkdayjobs.com/Samsung_Careers",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Expecting value: line 1 column 1 (char 0)",
    "ok": false
   },
   "Saronic": {
@@ -1219,7 +1225,7 @@
    "board": "saronic",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "total": 324
   },
   "Scaffold": {
@@ -1227,7 +1233,7 @@
    "board": "scaffold",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.2,
    "total": 6
   },
   "SecurityScorecard": {
@@ -1259,7 +1265,7 @@
    "board": "sevenai",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 43
   },
   "ShopBack": {
@@ -1267,7 +1273,7 @@
    "board": "shopback-2",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.6,
    "total": 58
   },
   "Siete Foods": {
@@ -1275,7 +1281,7 @@
    "board": "sietefoods-2",
    "matched": 0,
    "ok": true,
-   "seconds": 2.5,
+   "seconds": 0.1,
    "total": 10
   },
   "Signpost": {
@@ -1307,7 +1313,7 @@
    "board": "sitetracker",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.1,
    "total": 14
   },
   "Skimmer": {
@@ -1315,7 +1321,7 @@
    "board": "skimmer",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "total": 2
   },
   "Skyways": {
@@ -1323,7 +1329,7 @@
    "board": "skyways",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.1,
    "total": 18
   },
   "Snowflake": {
@@ -1331,15 +1337,15 @@
    "board": "snowflake",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
-   "total": 399
+   "seconds": 0.2,
+   "total": 398
   },
   "Sonar": {
    "ats": "lever",
    "board": "sonarsource",
    "matched": 0,
    "ok": true,
-   "seconds": 0.9,
+   "seconds": 0.3,
    "total": 115
   },
   "SpaceX": {
@@ -1347,16 +1353,16 @@
    "board": "spacex",
    "matched": 0,
    "ok": true,
-   "seconds": 2.3,
-   "total": 3375
+   "seconds": 2.8,
+   "total": 3360
   },
   "SpotOn": {
    "ats": "ashby",
    "board": "spoton",
    "matched": 1,
    "ok": true,
-   "seconds": 0.1,
-   "total": 67
+   "seconds": 0.2,
+   "total": 66
   },
   "SpyCloud": {
    "ats": "greenhouse",
@@ -1379,7 +1385,7 @@
    "board": "MicroStrategy1",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "total": 37
   },
   "SunWorks Landscape Partners": {
@@ -1403,7 +1409,7 @@
    "board": "tsmg",
    "matched": 0,
    "ok": true,
-   "seconds": 2.8,
+   "seconds": 10.4,
    "total": 4514
   },
   "TTEC Digital": {
@@ -1411,7 +1417,7 @@
    "board": "ttecdigital",
    "matched": 0,
    "ok": true,
-   "seconds": 3.1,
+   "seconds": 0.6,
    "total": 57
   },
   "Talkdesk": {
@@ -1441,7 +1447,7 @@
    "board": "tenstorrent",
    "matched": 0,
    "ok": true,
-   "seconds": 0.2,
+   "seconds": 0.7,
    "total": 140
   },
   "The American Housing Corporation": {
@@ -1449,7 +1455,7 @@
    "board": "american-housing",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.5,
    "total": 18
   },
   "The People Brand": {
@@ -1457,7 +1463,7 @@
    "board": "thepeoplebrand",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.3,
    "total": 10
   },
   "Theori": {
@@ -1465,7 +1471,7 @@
    "board": "theori",
    "matched": 0,
    "ok": true,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "total": 4
   },
   "Trunk Tools": {
@@ -1473,7 +1479,7 @@
    "board": "Trunk%20Tools",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.5,
    "total": 9
   },
   "TrustRadius": {
@@ -1497,13 +1503,13 @@
    "board": "upstart",
    "matched": 0,
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.6,
    "total": 74
   },
   "Visa": {
    "ats": "workday",
    "board": "visa.wd5.myworkdayjobs.com/Visa",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Expecting value: line 1 column 1 (char 0)",
    "ok": false
   },
   "VulnCheck": {
@@ -1519,7 +1525,7 @@
    "board": "Way",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.3,
    "total": 7
   },
   "Weedmaps": {
@@ -1541,7 +1547,7 @@
    "board": "Wise",
    "matched": 0,
    "ok": true,
-   "seconds": 1.7,
+   "seconds": 2.2,
    "total": 402
   },
   "Wursta": {
@@ -1549,13 +1555,13 @@
    "board": "wursta",
    "matched": 0,
    "ok": true,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "total": 5
   },
   "YETI": {
    "ats": "workday",
    "board": "yeticoolers.wd5.myworkdayjobs.com/YETI",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Expecting value: line 1 column 1 (char 0)",
    "ok": false
   },
   "ZenBusiness": {
@@ -1571,7 +1577,7 @@
    "board": "flyzipline",
    "matched": 0,
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.6,
    "total": 299
   },
   "eBay": {
@@ -1585,7 +1591,7 @@
    "board": "epay-policy",
    "matched": 0,
    "ok": true,
-   "seconds": 0.0,
+   "seconds": 0.4,
    "total": 7
   },
   "inKind": {
@@ -1609,9 +1615,9 @@
    "board": "webAI",
    "matched": 0,
    "ok": true,
-   "seconds": 0.6,
+   "seconds": 0.7,
    "total": 26
   }
  },
- "updated_at": "2026-12-04T22:30:27.561205+00:00"
+ "updated_at": "2026-12-05T07:47:43.804756+00:00"
 }
